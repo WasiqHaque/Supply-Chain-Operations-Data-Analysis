@@ -1,2 +1,3 @@
 # Supply-Chain-Operations-Data-Analysis
 The dataset consists of retail order and supply chain records covering sales, profit, customer segments, product categories, shipping modes, delivery timelines, and regional performance metrics.
+This project focuses on analyzing supply chain and operational performance using Power BI. The dashboard provides insights into sales performance, profitability, logistics efficiency, customer behavior, and product demand to support data-driven business decisions. The objective was to transform raw transactional data into actionable insights through interactive dashboards, KPI monitoring, and operational analytics.
